@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "saspi-mobile",
-    "slug": "saspi-mobile",
+    "name": "S.A.S.P.I. EN",
+    "slug": "saspi-mobile-en",
     "version": "1.0.0",
     "android": {
-      "package": "com.saspi.app",
+      "package": "com.saspi.app.en",
       "permissions": [
         "android.permission.health.READ_HEART_RATE",
         "android.permission.health.READ_OXYGEN_SATURATION",
